@@ -163,3 +163,71 @@ Lihat [docs/09-references.md](docs/09-references.md). Inti:
 
 **Tidak berafiliasi** dengan Huawei, HiSilicon, Armbian, operator, atau penulis upstream. **Tanpa
 garansi.** Backup dulu; risiko di pundakmu.
+
+---
+
+## Kumpulan link lengkap (kalau tidak boleh disertakan binary/proprietary, pakai link ini)
+
+Repo GitHub kit ini: **https://github.com/ReffkiAndreaPratama/ec6108v9-linux-kit**.
+Kumpulan link berguna lengkap ada di **[LINKS.md](LINKS.md)**. Lisensi/proprietary ada di
+**[LICENSES.md](LICENSES.md)** & **[NOTICE.md](NOTICE.md)**.
+
+### Kit ini
+- Kit repo: https://github.com/ReffkiAndreaPratama/ec6108v9-linux-kit
+- `LINKS.md`, `LICENSES.md`, `NOTICE.md`, `docs/`, `checklists/`, `hardware/`, `tools/`, `scripts/`, `backup/`, `recovery/`, `vendor/`, `sdk/`, `secure-boot/`, `os/`, `firmware/`.
+
+### Device & chipset
+- FCC ID QISEC6108V9: https://fccid.io/QISEC6108V9
+- Manual EC6108V9: https://www.manualslib.com/manual/1302633/Huawei-Ec6108v9.html
+- Hi3798M V100 Brief Data Sheet: https://www.silicondevice.com/file.upload/images/Gid1563Pdf_Hi3798MV100.pdf
+- histb-mainline EC6108V9C: https://histb-mainline.github.io/appendix/boards/ec6108v9c.html
+- EC6108V9C Linux kernel (same SoC, not same board): https://github.com/loonpn/ec6108v9c-linux-kernel
+
+### Full Linux / community SDK (no need Armbian)
+- `docs/10-full-linux-no-armbian.md`, `docs/03-build-linux.md`, `sdk/README.md`, `sdk/PROPRIETARY-BLOBS.md`.
+- **glinuz/hi3798mv100**: https://github.com/glinuz/hi3798mv100
+- **lucamot/HiSTB**: https://github.com/lucamot/HiSTB
+- **yuzhongbin/HiSTB**: https://github.com/yuzhongbin/HiSTB
+- **QGB/hi3796mv100**: https://github.com/QGB/hi3796mv100
+- **HiSTBLinuxV100R005C00SPC050**: https://github.com/tegzwn/HiSTBLinuxV100R005C00SPC050
+- **HiSTBLinuxV100R005C00SPC060** (Gitee `lh736`): https://gitee.com/lh736/HiSTBLinuxV100R005C00SPC060
+- **teasiu/huawei-ec6108v9**: https://github.com/teasiu/huawei-ec6108v9
+- **HiNas histb.com**: https://www.histb.com ; https://www.histb.com/devices ; https://www.histb.com/docs/nas-skill/kernel ; https://www.histb.com/docs/tutorial-basics/usb-flash
+- SDK `HiSTBLinuxV100R005C00SPC041B020`, `HiSTBLinuxV100R005C00SPC050`, `HiSTBLinuxV100R005C00SPC060`, `hi3798mv100_defconfig`, `hi3798mdmo1d`, `mdmo1g`, `HiSTB-doc`, `tools/windows/HiTool`, `tools/linux/ADVCA`.
+- **Full SDK komunitas besar tidak ikut karena ukuran/lisensi; pakai `git submodule add ...`, clone upstream, atau `LINKS.md`. Tidak di-re-lisensi.**
+
+### Tools (kalau tidak boleh disertakan, linknya di README)
+- `tools/TOOLS.md`, `tools/HITOOL.md`, `tools/PROPRIETARY.md`, `hardware/serial-uart-pinout.md`, `hardware/shorting-points.md`, `partitions/`.
+- **HiTool / HiBurn proprietary HiSilicon TIDAK disertakan.** Cari dari SDK `tools/windows/HiTool`, HiSilicon resmi, atau sumber komunitas tepercaya; **jangan pakai mirror tidak tepercaya; jangan crack; verifikasi checksum; no key.**
+- HiSilicon docs: https://www.hisilicon.com ; https://docs.hisilicon.com
+- HiBurn guide (proprietary, no copying): https://www.scribd.com/document/693094484/HiBurn-%E5%B7%A5%E5%85%B7%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97
+- BurnTool guide (proprietary, no copying): https://docs.hisilicon.com/repos/fbb_burntool/zh-CN/master/tool/BurnTool%E5%B7%A5%E5%85%B7%20%E4%BD%BF%E7%94%A8%E6%8C%87%E5%8D%97.html
+- `teasiu/huawei-ec6108v9` appendix tools upstream; appendix tidak disertakan.
+- Community mirrors **tidak diverifikasi & tidak direkomendasikan**; no license; no checksum; no malware guarantee; no key.
+- Open-source `OpenHisiIpCam/hiburn` (**MIT**, **not Huawei HiBurn**, not EC6108V9 proof, not bundled): https://github.com/OpenHisiIpCam/hiburn
+- TTL-USB CP2102/PL2303/FT232/CH340, **3.3V**, GND, TX↔RX, 115200 8N1; `minicom`, `screen`, `picocom`, PuTTY; `adb`, `fastboot`, `mkbootargs`, `make_ext4fs`, `mkimage`, `debootstrap`, `qemu-arm-static`, `qemu-user-static`, `HiUSBurn`, Zadig (`zadig.akeo.ie`), `SP32SW`, `Zadig`, `HiLoader`, `HiReg`, `HiFastplay`, `HiDebugger`, `HiPro_USB`, `ToolPlatform`.
+- **No auto-flashing in kit; no proprietary tool bundled; no key.**
+
+### Backup & recovery
+- `backup/README.md`, `docs/02-backup-and-unlock.md`, `docs/06-recovery-brick.md`, `checklists/before-flash.md`, `recovery/`, `partitions/`, `firmware/README.md`, `scripts/01-backup-android.sh`, `scripts/06-flash-precheck.sh`.
+- `recovery/teasiu-huawei-ec6108v9/` + `vendor/huawei-ec6108v9/` (komunitas 4G; verbatim; no license; risk).
+- `ec6108v9-4g-eMMC.xml`, `emmc_partitions.xml`, `fastboot.bin`, `bootargs.bin`, `recovery.img`, `deviceinfo`, `baseparam.bin`, `pqparam`, `fastplay`, `logo.img`, `fastboot-burn.bin`, `hi_kernel.bin`, `rootfs`, `update.zip`, `update.img`, `backup`, `nandroid`, `armbian-ddbr`.
+- `armbian-ddbr` community: https://www.znds.com/tv-1250062-1-1.html
+- **Original firmware/backup not bundled; backup own; no mixing; read-only `dd if=`; no auto `dd of=`.**
+
+### Secure boot
+- `secure-boot/README.md`, `sdk/PROPRIETARY-BLOBS.md`, `tools/PROPRIETARY.md`, `LICENSES.md`, `LINKS.md`.
+- `kode secure boot` = source/config locations (`source/boot`, `source/security`, `source/tee`, `tools/linux/ADVCA`, `*_security_cfg.mak`, `*_tee_cfg.mak`, `*_apploader_cfg.mak`, `CFG_HI_*`, `otp_*`, `trustedcore`, `cipher`, `klad`, `plcipher`); **not keys.**
+- DeepWiki note: https://deepwiki.com/lucamot/HiSTBLinuxV100R005C00SPC050/3.3-apploader-tee-and-security-configuration-variants
+- **No secure boot key, no RSA key, no `otp` customer key, no `StbPrivData`, no `otpreadall` output, no signing key, no unlock key, no `otpwrite`, no `otp_burntoecurechipset`, no bypass, no secure-boot disabling, no high-secure `(CA)` guarantee.**
+- **`otp_burntoecurechipset` irreversible; do not run. `otpwrite` one-way; do not run. `saveenv`, `mmc write`, `nand`, `mw`, `mm`, `dd of=...`, `fastboot flash` not blind.**
+
+### OS & all
+- `os/README.md`, `docs/04-armbian.md`, `docs/07-android-root-alt.md`, `docs/10-full-linux-no-armbian.md`.
+- **Original Android 4.4.2**; custom Android komunitas; **full Linux no need Armbian**; Ubuntu/Debian armhf; HiNas; **optional Armbian**; CoreELEC; OpenWrt; recovery.
+- Armbian: https://www.armbian.org ; https://docs.armbian.org ; `ophub/amlogic-s9xxx-armbian`; forum.armbian.com; **no official EC6108V9 image; not required.**
+- CoreELEC: https://wiki.coreelec.org ; OpenWrt separate; **community not verified; no image; no guarantee.**
+- **No OS image/firmware/proprietary/key bundled. No mixing. Own risk.**
+
+### Lisensi / proprietary
+`LICENSES.md`, `tools/PROPRIETARY.md`, `sdk/PROPRIETARY-BLOBS.md`, `NOTICE.md`. **Kit original MIT; upstream tidak di-re-lisensi; proprietary tidak disertakan; no key; no warranty.**
