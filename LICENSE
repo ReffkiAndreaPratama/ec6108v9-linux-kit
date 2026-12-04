@@ -1,0 +1,38 @@
+MIT License
+
+Copyright (c) 2026 EC6108V9 Linux Kit contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------------
+SCOPE OF THIS LICENSE
+
+This license applies ONLY to original content authored for this kit (docs,
+checklists, scripts, templates, structure). It does NOT apply to:
+
+- Upstream / community projects under `vendor/` and `recovery/` (e.g.
+  teasiu/huawei-ec6108v9, glinuz/hi3798mv100, lucamot/HiSTB, HiSTBLinux SDK):
+  those remain under their own licenses; NOT re-licensed here.
+- Proprietary tools NOT included (HiTool, HiBurnTool, HiBurn, HiSilicon
+  drivers/blobs): not distributed here; separate terms apply.
+- Original Huawei / operator firmware, backups, keys: not distributed; original
+  firmware rights remain with their owners; this kit includes none.
+- Community-sourced binaries copied verbatim under `recovery/`/`vendor/` from
+  upstream where no license was found: copied as-is; NOT re-licensed; upstream
+  rights remain; see NOTICE.md. Redistribution is at your own risk; verify.

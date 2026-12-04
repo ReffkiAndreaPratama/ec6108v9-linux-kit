@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="GB2312" ?>
+<!--
+  TEMPLATE — JANGAN PAKAI TANPA VERIFIKASI.
+  Isi Start/Length sesuai PCB + storage (4G vs 8G!) + board (HD60) + XML original + backup.
+  Sesuaikan SelectFile path Windows. Sel="1" hanya untuk partisi yang benar-benar mau ditulis.
+  Verifikasi dengan `cat /proc/partitions`, XML original, HiTool, backup. Bukan siap pakai.
+  Contoh referensi 4G: partitions/ec6108v9-4g-eMMC.xml (upstream teasiu; verifikasi).
+-->
+<Partition_Info ProgrammerFile="">
+  <!-- WAJIB verifikasi; contoh nilai dari 4G upstream; sesuaikan! -->
+  <Part Sel="1" PartitionName="fastboot"   FlashType="emmc" FileSystem="none"    Start="0"   Length="1M"  SelectFile="{{PATH}}\fastboot.bin"/>
+  <Part Sel="1" PartitionName="bootargs"   FlashType="emmc" FileSystem="none"    Start="1M"  Length="4M"  SelectFile="{{PATH}}\bootargs.bin"/>
+  <Part Sel="1" PartitionName="recovery"   FlashType="emmc" FileSystem="none"    Start="5M"  Length="16M" SelectFile="{{PATH}}\recovery.img"/>
+  <Part Sel="1" PartitionName="deviceinfo" FlashType="emmc" FileSystem="none"    Start="21M" Length="1M"  SelectFile="{{PATH}}\deviceinfo"/>
+  <Part Sel="1" PartitionName="baseparam"  FlashType="emmc" FileSystem="none"    Start="22M" Length="4M"  SelectFile="{{PATH}}\baseparam.bin"/>
+  <Part Sel="1" PartitionName="pqparam"    FlashType="emmc" FileSystem="none"    Start="26M" Length="4M"  SelectFile="{{PATH}}\pqparam"/>
+  <Part Sel="1" PartitionName="logo"       FlashType="emmc" FileSystem="none"    Start="30M" Length="4M"  SelectFile="{{PATH}}\logo.img"/>
+  <Part Sel="1" PartitionName="fastplay"   FlashType="emmc" FileSystem="none"    Start="50M" Length="16M" SelectFile="{{PATH}}\fastplay"/>
+  <!-- ... -->
+  <Part Sel="0" PartitionName="misc"       FlashType="emmc" FileSystem="none"    Start="{{?}}" Length="{{?}}" SelectFile=""/>
+  <Part Sel="0" PartitionName="factory"    FlashType="emmc" FileSystem="none"    Start="{{?}}" Length="{{?}}" SelectFile=""/>
+  <Part Sel="0" PartitionName="kernel"     FlashType="emmc" FileSystem="none"    Start="{{?}}" Length="{{?}}" SelectFile="{{PATH}}\hi_kernel.bin"/>
+  <Part Sel="0" PartitionName="system"     FlashType="emmc" FileSystem="ext3/4"  Start="{{?}}" Length="{{?}}" SelectFile="{{PATH}}\rootfs.img"/>
+  <Part Sel="0" PartitionName="userdata"   FlashType="emmc" FileSystem="ext3/4"  Start="{{?}}" Length="-"   SelectFile=""/>
+</Partition_Info>

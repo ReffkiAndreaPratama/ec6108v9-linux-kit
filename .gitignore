@@ -1,0 +1,36 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# originals & backups (never commit!)
+firmware/*
+!firmware/README.md
+backup-out/
+**/backup-out/
+**/original-firmware/
+*.ab
+nandroid/
+# NOTE: recovery binaries under recovery/ & vendor/ are intentionally committed; don't ignore globally.
+
+# generated images & build outputs
+/rootfs.img
+/system.img
+/userdata.img
+/boot.img
+/hi_kernel.bin
+/fastboot-burn.bin
+/rootfs/
+/out/
+/build/
+/buildlog.txt
+/kernel-build.log
+*.log
+/defconfig.bak-kit
+*.bak-kit
+cfg.mak
+.kernel-build.log
+# vendor SDK can be huge; consider git submodule instead of committing
+# vendor/hi3798mv100/HiSTBLinuxV100R005C00SPC041B020/
+
+# serial logs
+*.cap
